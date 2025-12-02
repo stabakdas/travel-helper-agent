@@ -1,0 +1,9 @@
+# Ignore the virtual environment folder
+.venv/
+__pycache__/
+
+# Ignore environment variables (API KEYS)
+.env
+
+# Ignore OS generated files
+.DS_Store
